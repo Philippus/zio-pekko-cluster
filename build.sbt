@@ -1,7 +1,7 @@
 val mainScala = "2.13.18"
 val allScala  = Seq(mainScala)
 
-val zioVersion   = "2.1.28"
+val zioVersion   = "2.2.0"
 val pekkoVersion = "2.0.0"
 
 inThisBuild(
